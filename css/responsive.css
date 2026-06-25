@@ -1,0 +1,282 @@
+@media (max-width: 1180px) {
+  .site-header,
+  .listing-header {
+    grid-template-columns: 1fr auto;
+    min-height: auto;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .main-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+
+  .main-nav a {
+    padding: 12px 0;
+    white-space: nowrap;
+  }
+
+  .main-nav .is-active::after {
+    bottom: 4px;
+  }
+
+  .search-form {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    width: 100%;
+  }
+
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(140px, 1fr));
+    gap: 24px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .filter-block {
+    margin-bottom: 0;
+  }
+
+  .listing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    align-items: start;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .category-showcase,
+  .offer,
+  .footer-grid,
+  .bundle-box {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    gap: 34px;
+  }
+
+  .hero-model {
+    min-height: 430px;
+  }
+
+  .feature-women {
+    min-height: 420px;
+  }
+
+  .home-grid,
+  .essentials-grid,
+  .listing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .offer-copy,
+  .offer-art {
+    border-radius: var(--radius-sm);
+  }
+
+  .offer-art {
+    min-height: 280px;
+  }
+
+  .footer-grid {
+    gap: 44px;
+  }
+
+  .footer-bottom,
+  .catalog-toolbar,
+  .sticky-cart {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    display: block;
+  }
+
+  .footer-bottom a {
+    display: inline-block;
+    margin: 18px 28px 0 0;
+  }
+
+  .catalog-toolbar {
+    display: flex;
+  }
+
+  .bundle-total {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .sticky-cart {
+    display: flex;
+    gap: 14px;
+  }
+
+  .sticky-cart .btn {
+    width: 100%;
+  }
+
+  .has-sticky-cart {
+    padding-bottom: 230px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --space-page: 18px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+
+  .site-header {
+    gap: 14px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .main-nav {
+    gap: 20px;
+    font-size: 14px;
+  }
+
+  .hero {
+    padding-top: 42px;
+    background: linear-gradient(145deg, #ebe7d9 0 62%, #51574f 62%);
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .button-row,
+  .signup-form {
+    flex-direction: column;
+  }
+
+  .btn,
+  .signup-form button {
+    width: 100%;
+  }
+
+  .signup-form input,
+  .signup-form button {
+    min-height: 54px;
+    border: 1px solid #cfd4e4;
+    border-radius: var(--radius-sm);
+  }
+
+  .home-grid,
+  .essentials-grid,
+  .listing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-media,
+  .listing-card .product-media {
+    min-height: 320px;
+  }
+
+  .section-pad,
+  .product-section,
+  .testimonial,
+  .newsletter,
+  .listing-main,
+  .details-main {
+    padding-top: 56px;
+    padding-bottom: 72px;
+  }
+
+  .listing-intro {
+    margin-bottom: 54px;
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, minmax(170px, 1fr));
+  }
+
+  .catalog-toolbar label,
+  .catalog-toolbar select {
+    width: 100%;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .thumbs {
+    display: flex;
+    order: 2;
+    overflow-x: auto;
+  }
+
+  .thumb {
+    flex: 0 0 82px;
+  }
+
+  .main-product-art {
+    min-height: 430px;
+  }
+
+  .size-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bundle-section {
+    padding-top: 62px;
+    margin-top: 40px;
+  }
+
+  .bundle-box {
+    padding: 24px;
+  }
+
+  .bundle-items {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .bundle-product {
+    width: 110px;
+    height: 120px;
+  }
+
+  .bundle-total .btn {
+    min-width: 0;
+  }
+
+  .pagination {
+    gap: 8px;
+  }
+
+  .pagination a,
+  .pagination span {
+    min-width: 40px;
+    height: 40px;
+  }
+}
